@@ -1,0 +1,862 @@
+{
+  "cron": {
+    "cron_dirs": [
+      {
+        "entries": [
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.d/.placeholder",
+            "permissions": "0644",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.d/anacron",
+            "permissions": "0644",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.d/e2scrub_all",
+            "permissions": "0644",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.d/sysstat",
+            "permissions": "0644",
+            "type": "file"
+          }
+        ],
+        "error": null,
+        "metadata": {
+          "owner_gid": 0,
+          "owner_group": "root",
+          "owner_uid": 0,
+          "owner_user": "root",
+          "path": "/etc/cron.d",
+          "permissions": "0755",
+          "type": "dir"
+        },
+        "path": "/etc/cron.d",
+        "present": true
+      },
+      {
+        "entries": [
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.daily/.placeholder",
+            "permissions": "0644",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.daily/0anacron",
+            "permissions": "0755",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.daily/apport",
+            "permissions": "0755",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.daily/apt-compat",
+            "permissions": "0755",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.daily/dpkg",
+            "permissions": "0755",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.daily/google-chrome",
+            "permissions": "0777",
+            "type": "symlink"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.daily/logrotate",
+            "permissions": "0755",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.daily/man-db",
+            "permissions": "0755",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.daily/sysstat",
+            "permissions": "0755",
+            "type": "file"
+          }
+        ],
+        "error": null,
+        "metadata": {
+          "owner_gid": 0,
+          "owner_group": "root",
+          "owner_uid": 0,
+          "owner_user": "root",
+          "path": "/etc/cron.daily",
+          "permissions": "0755",
+          "type": "dir"
+        },
+        "path": "/etc/cron.daily",
+        "present": true
+      },
+      {
+        "entries": [
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.hourly/.placeholder",
+            "permissions": "0644",
+            "type": "file"
+          }
+        ],
+        "error": null,
+        "metadata": {
+          "owner_gid": 0,
+          "owner_group": "root",
+          "owner_uid": 0,
+          "owner_user": "root",
+          "path": "/etc/cron.hourly",
+          "permissions": "0755",
+          "type": "dir"
+        },
+        "path": "/etc/cron.hourly",
+        "present": true
+      },
+      {
+        "entries": [
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.weekly/.placeholder",
+            "permissions": "0644",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.weekly/0anacron",
+            "permissions": "0755",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.weekly/man-db",
+            "permissions": "0755",
+            "type": "file"
+          }
+        ],
+        "error": null,
+        "metadata": {
+          "owner_gid": 0,
+          "owner_group": "root",
+          "owner_uid": 0,
+          "owner_user": "root",
+          "path": "/etc/cron.weekly",
+          "permissions": "0755",
+          "type": "dir"
+        },
+        "path": "/etc/cron.weekly",
+        "present": true
+      },
+      {
+        "entries": [
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.monthly/.placeholder",
+            "permissions": "0644",
+            "type": "file"
+          },
+          {
+            "owner_gid": 0,
+            "owner_group": "root",
+            "owner_uid": 0,
+            "owner_user": "root",
+            "path": "/etc/cron.monthly/0anacron",
+            "permissions": "0755",
+            "type": "file"
+          }
+        ],
+        "error": null,
+        "metadata": {
+          "owner_gid": 0,
+          "owner_group": "root",
+          "owner_uid": 0,
+          "owner_user": "root",
+          "path": "/etc/cron.monthly",
+          "permissions": "0755",
+          "type": "dir"
+        },
+        "path": "/etc/cron.monthly",
+        "present": true
+      }
+    ],
+    "crontab": {
+      "error": null,
+      "metadata": {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/etc/crontab",
+        "permissions": "0644",
+        "type": "file"
+      },
+      "path": "/etc/crontab",
+      "present": true
+    }
+  },
+  "env": {
+    "path_entries": [
+      "/home/lameiro0x/.cabal/bin",
+      "/home/fomo/.ghcup/bin",
+      "/home/lameiro0x/.cargo/bin",
+      "/home/fomo/.local/bin",
+      "/usr/local/sbin",
+      "/usr/local/bin",
+      "/usr/sbin",
+      "/usr/bin",
+      "/sbin",
+      "/bin",
+      "/usr/games",
+      "/usr/local/games",
+      "/snap/bin",
+      "/snap/bin"
+    ],
+    "writable_path_entries": [
+      "/home/lameiro0x/.cargo/bin"
+    ]
+  },
+  "findings": [
+    {
+      "category": "CORRELATED",
+      "confidence": "HIGH",
+      "description": "Docker group membership with the docker binary present can enable container-based privilege escalation.",
+      "evidence": [
+        "Group: docker(127)",
+        "Docker binary: /usr/bin/docker"
+      ],
+      "id": "fa84ce67a779664c03357c7db41687051b66a862dc6fbc325bd7fadea5d8eb14",
+      "metadata": {
+        "components": [
+          "873e069945d2244653ec5120a486066619c0ea7aa33d1344ec817e7573c49b84"
+        ],
+        "correlated": true,
+        "docker_path": "/usr/bin/docker",
+        "rule": "docker_group_and_binary"
+      },
+      "mitigation": "Remove unnecessary docker group membership and restrict docker usage.",
+      "risk": "Docker access often allows host-level control through privileged containers or mounted filesystems.",
+      "severity": "HIGH",
+      "title": "Docker group with docker binary present"
+    },
+    {
+      "category": "CORRELATED",
+      "confidence": "MEDIUM",
+      "description": "Privileged group membership combined with sudo availability increases escalation risk.",
+      "evidence": [
+        "Group: adm(4)",
+        "Group: sudo(27)",
+        "Group: lpadmin(114)",
+        "Group: docker(127)",
+        "Sudo: installed"
+      ],
+      "id": "844f23af089c4743bcdb0ee7d7c083f9637b5d543197e05340e348a408b3343c",
+      "metadata": {
+        "components": [
+          "873e069945d2244653ec5120a486066619c0ea7aa33d1344ec817e7573c49b84"
+        ],
+        "correlated": true,
+        "rule": "privileged_groups_and_sudo",
+        "sudo_return_code": 1
+      },
+      "mitigation": "Restrict privileged group membership and review sudo configuration.",
+      "risk": "Privileged group access and sudo availability can enable administrative actions if misconfigured.",
+      "severity": "HIGH",
+      "title": "Privileged groups with sudo available"
+    },
+    {
+      "category": "CORRELATED",
+      "confidence": "MEDIUM",
+      "description": "Writable PATH entries combined with SUID binaries increase the impact of path hijacking.",
+      "evidence": [
+        "PATH writable: /home/lameiro0x/.cargo/bin",
+        "SUID count: 24",
+        "SUID: /bin/brightnessctl",
+        "SUID: /bin/chfn",
+        "SUID: /bin/chsh",
+        "SUID: /bin/fusermount3",
+        "SUID: /bin/gpasswd",
+        "SUID: ... (19 more)"
+      ],
+      "id": "f3234233903f871be0804de899d7090ddcbc00359d0f07aa73942ed6691fe321",
+      "metadata": {
+        "components": [
+          "8ba20dafa58a21e384985474cd784bf3ec476d15ddd05224b074d98c6c232ecd"
+        ],
+        "correlated": true,
+        "rule": "writable_path_and_suid",
+        "suid_count": 24,
+        "writable_entries": [
+          "/home/lameiro0x/.cargo/bin"
+        ]
+      },
+      "mitigation": "Remove write access from PATH entries and reduce unnecessary SUID binaries.",
+      "risk": "A writable PATH can allow execution of attacker-controlled binaries in the presence of privileged SUID programs.",
+      "severity": "HIGH",
+      "title": "Writable PATH with SUID binaries present"
+    },
+    {
+      "category": "GROUPS",
+      "confidence": "HIGH",
+      "description": "User belongs to groups that commonly grant elevated access.",
+      "evidence": [
+        "adm(4)",
+        "sudo(27)",
+        "lpadmin(114)",
+        "docker(127)"
+      ],
+      "id": "873e069945d2244653ec5120a486066619c0ea7aa33d1344ec817e7573c49b84",
+      "metadata": {
+        "count": 4,
+        "groups": [
+          {
+            "gid": 4,
+            "name": "adm"
+          },
+          {
+            "gid": 27,
+            "name": "sudo"
+          },
+          {
+            "gid": 114,
+            "name": "lpadmin"
+          },
+          {
+            "gid": 127,
+            "name": "docker"
+          }
+        ]
+      },
+      "mitigation": "Review and remove unnecessary privileged group memberships.",
+      "risk": "Group membership can permit administrative actions or access to sensitive resources.",
+      "severity": "HIGH",
+      "title": "Privileged group membership"
+    },
+    {
+      "category": "PATH",
+      "confidence": "HIGH",
+      "description": "One or more PATH entries are writable by the current user.",
+      "evidence": [
+        "/home/lameiro0x/.cargo/bin"
+      ],
+      "id": "8ba20dafa58a21e384985474cd784bf3ec476d15ddd05224b074d98c6c232ecd",
+      "metadata": {
+        "count": 1,
+        "writable_entries": [
+          "/home/lameiro0x/.cargo/bin"
+        ]
+      },
+      "mitigation": "Remove write access for unprivileged users or adjust PATH ordering.",
+      "risk": "Writable PATH entries can allow execution of user-controlled binaries if higher-privilege processes rely on PATH.",
+      "severity": "MEDIUM",
+      "title": "Writable PATH directory"
+    }
+  ],
+  "metadata": {
+    "host": {
+      "architecture": "x86_64",
+      "hostname": "laptop",
+      "python": "3.12.3",
+      "release": "6.14.0-36-generic",
+      "system": "Linux",
+      "version": "#36~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 15 15:45:17 UTC 2"
+    },
+    "timestamp": "2025-12-31T19:53:24.181698+00:00",
+    "tool": {
+      "name": "local-privesc-analyzer",
+      "version": "0.4.0"
+    }
+  },
+  "sudo": {
+    "command": [
+      "sudo",
+      "-n",
+      "-l"
+    ],
+    "return_code": 1,
+    "stderr": "sudo: a password is required\n",
+    "stdout": ""
+  },
+  "suid": {
+    "scan_paths": [
+      {
+        "error": null,
+        "path": "/bin",
+        "present": true
+      },
+      {
+        "error": null,
+        "path": "/usr/bin",
+        "present": true
+      },
+      {
+        "error": null,
+        "path": "/usr/local/bin",
+        "present": true
+      }
+    ],
+    "sgid_files": [
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/brightnessctl",
+        "permissions": "6755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 42,
+        "owner_group": "shadow",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/chage",
+        "permissions": "2755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 997,
+        "owner_group": "crontab",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/crontab",
+        "permissions": "2755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/dotlock.mailutils",
+        "permissions": "2755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 42,
+        "owner_group": "shadow",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/expiry",
+        "permissions": "2755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 104,
+        "owner_group": "_ssh",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/ssh-agent",
+        "permissions": "2755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/brightnessctl",
+        "permissions": "6755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 42,
+        "owner_group": "shadow",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/chage",
+        "permissions": "2755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 997,
+        "owner_group": "crontab",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/crontab",
+        "permissions": "2755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/dotlock.mailutils",
+        "permissions": "2755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 42,
+        "owner_group": "shadow",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/expiry",
+        "permissions": "2755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 104,
+        "owner_group": "_ssh",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/ssh-agent",
+        "permissions": "2755",
+        "type": "file"
+      }
+    ],
+    "suid_files": [
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/brightnessctl",
+        "permissions": "6755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/chfn",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/chsh",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/fusermount3",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/gpasswd",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/mount",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/newgrp",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/passwd",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/pkexec",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/su",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/sudo",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/bin/umount",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/brightnessctl",
+        "permissions": "6755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/chfn",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/chsh",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/fusermount3",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/gpasswd",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/mount",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/newgrp",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/passwd",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/pkexec",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/su",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/sudo",
+        "permissions": "4755",
+        "type": "file"
+      },
+      {
+        "owner_gid": 0,
+        "owner_group": "root",
+        "owner_uid": 0,
+        "owner_user": "root",
+        "path": "/usr/bin/umount",
+        "permissions": "4755",
+        "type": "file"
+      }
+    ]
+  },
+  "summary": {
+    "by_severity": {
+      "HIGH": 4,
+      "LOW": 0,
+      "MEDIUM": 1
+    },
+    "correlated_findings": 3,
+    "independent_findings": 2,
+    "total_findings": 5
+  },
+  "user": {
+    "euid": 1000,
+    "groups": [
+      {
+        "gid": 4,
+        "name": "adm"
+      },
+      {
+        "gid": 20,
+        "name": "dialout"
+      },
+      {
+        "gid": 24,
+        "name": "cdrom"
+      },
+      {
+        "gid": 27,
+        "name": "sudo"
+      },
+      {
+        "gid": 30,
+        "name": "dip"
+      },
+      {
+        "gid": 46,
+        "name": "plugdev"
+      },
+      {
+        "gid": 100,
+        "name": "users"
+      },
+      {
+        "gid": 114,
+        "name": "lpadmin"
+      },
+      {
+        "gid": 127,
+        "name": "docker"
+      },
+      {
+        "gid": 995,
+        "name": "input"
+      },
+      {
+        "gid": 1000,
+        "name": "lameiro0x"
+      }
+    ],
+    "home": "/home/lameiro0x",
+    "uid": 1000,
+    "username": "lameiro0x"
+  }
+}
